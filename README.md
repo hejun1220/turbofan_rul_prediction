@@ -89,11 +89,7 @@ First put the three NASA files in `data/` (see [data/README.md](data/README.md))
 
 ## Team and my role
 
-This was a four-person final project for a machine learning course at Purdue University (Fall 2026), with Jigar Bhatt, Jui-Yu (Grace) Chang, and Charmi Mehta.
-
 I designed the validation setup, prepared the shared dataset and RUL labels, and built the baseline, OLS, and Ridge models. I also integrated the final test, error analysis, and permutation importance. Jigar worked on data preparation and exploratory analysis, Grace on Random Forest, and Charmi on Gradient Boosting. The notebook here is my own version, which runs all six models in one place.
-
-AI tools (ChatGPT and Claude) were used for learning support, writing, and organizing this repository.
 
 ## Reference
 
