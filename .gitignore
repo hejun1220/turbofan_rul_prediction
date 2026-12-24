@@ -1,0 +1,12 @@
+# NASA data files: download them yourself (see data/README.md)
+data/train_FD001.txt
+data/test_FD001.txt
+data/RUL_FD001.txt
+
+# large file created by the notebook
+outputs/train_FD001_labeled.csv
+
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store
