@@ -13,9 +13,9 @@ Remaining Useful Life (RUL) is the number of operating cycles an engine has left
 
 The simplest estimate uses only age: average lifetime minus current cycle. But the training engines failed anywhere between 128 and 362 cycles, so age alone misses a lot.
 
-![Sensor trends by age and by cycles before failure](figures/sensor_trends.png)
+![Sensor trends by age and by cycles before failure](figures/sensor_trends_annotated.png)
 
-*Top: eight engines by age. Bottom: the same engines lined up at failure (0). The sensor patterns are more consistent when engines are lined up at failure.*
+*Top: eight engines by age. Bottom: the same engines lined up at failure (0). The red engine fails early, at cycle 137, and its sensors change earlier than the others. Lined up at failure, all eight engines follow a similar pattern, especially in the last 50 cycles or so.*
 
 ## Data
 
@@ -56,6 +56,12 @@ Only the four models chosen in advance were run on the test set. Validation and 
 | OLS, age + sensors | 23.36 | 28.01 | 25.71 |
 | **Gradient Boosting** | **10.19** | **17.17** | **22.06** |
 
+**What the model relies on**
+
+![Permutation importance of the Gradient Boosting model](figures/permutation_importance.png)
+
+*Each bar shows how much the validation error grows when one input is shuffled. Engine age (cycle) matters most, followed by Sensors 11 and 4. Correlated sensors can replace each other, so a low bar does not mean a sensor is useless.*
+
 ## What I learned
 
 - **A simple baseline is worth including.** OLS with age only was worse than the average-lifetime rule. Near failure, it overestimated RUL by about 45 cycles on average.
@@ -82,7 +88,7 @@ First put the three NASA files in `data/` (see [data/README.md](data/README.md))
 ```
 ├── FD001_RUL.ipynb   full analysis, from raw data to final test
 ├── data/             folds, cutoffs, and download instructions
-├── figures/          plots created by the notebook
+├── figures/          plots from the analysis
 ├── outputs/          predictions and result tables
 └── requirements.txt
 ```
