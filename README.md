@@ -87,10 +87,6 @@ First put the three NASA files in `data/` (see [data/README.md](data/README.md))
 └── requirements.txt
 ```
 
-## Team and my role
-
-I designed the validation setup, prepared the shared dataset and RUL labels, and built the baseline, OLS, and Ridge models. I also integrated the final test, error analysis, and permutation importance. Jigar worked on data preparation and exploratory analysis, Grace on Random Forest, and Charmi on Gradient Boosting. The notebook here is my own version, which runs all six models in one place.
-
 ## Reference
 
 A. Saxena, K. Goebel, D. Simon, and N. Eklund, "Damage Propagation Modeling for Aircraft Engine Run-to-Failure Simulation," PHM08, 2008. Data: [NASA Open Data Portal](https://data.nasa.gov/dataset/cmapss-jet-engine-simulated-data).
